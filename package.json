@@ -51,7 +51,7 @@
     "@tippyjs/react": "^4.2.6",
     "allotment": "^1.20.0",
     "autoprefixer": "^10.4.18",
-    "axios": "^1.5.1",
+    "axios": "^1.22.0",
     "codemirror": "^6.0.1",
     "date-fns": "^3.6.0",
     "eslint-import-resolver-alias": "^1.1.2",
